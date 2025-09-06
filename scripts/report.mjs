@@ -8,7 +8,7 @@ fs.mkdirSync(runDir, { recursive: true });
 function readLhrs(dir) {
   let files = [];
   try {
-    files = fs.readdirSync(dir).filter(f => f.endsWith('.json') && f.includes('lhr'));
+    files = fs.readdirSync(dir).filter(f => f.endsWith('.json') && f.includes('report'));
   } catch {}
   const results = [];
   for (const file of files) {
