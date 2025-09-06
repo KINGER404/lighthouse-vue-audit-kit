@@ -13,7 +13,6 @@ dist/
 
 # dotenv environment variables file
 *.env
-*.env.*
 
 # reports
 urls.json
